@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amantes por las Motos</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #101010;
+    color: white;
+}
+
+header {
+    background: #080808;
+    padding: 22px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    border-bottom: 3px solid #e50914;
+}
+
+header h1 {
+    color: #e50914;
+    font-size: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #e50914;
+}
+
+.portada {
+    min-height: 450px;
+    background:
+    linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.75)),
+    url("https://images.unsplash.com/photo-1558981806-ec527fa84c39?w=1600");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.portada h2 {
+    font-size: 48px;
+    color: #e50914;
+    margin-bottom: 15px;
+}
+
+.portada p {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+.boton {
+    background: #e50914;
+    color: white;
+    padding: 14px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+
+.boton:hover {
+    background: #a90008;
+}
+
+.titulo {
+    text-align: center;
+    padding: 40px 15px 15px;
+}
+
+.titulo h2 {
+    color: #e50914;
+    font-size: 32px;
+}
+
+.titulo p {
+    color: #ccc;
+    margin-top: 10px;
+}
+
+.catalogo {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    padding: 35px;
+    max-width: 1300px;
+    margin: auto;
+}
+
+.moto {
+    background: #202020;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #383838;
+    transition: .3s;
+}
+
+.moto:hover {
+    transform: translateY(-8px);
+    border-color: #e50914;
+}
+
+.moto img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    background: white;
+}
+
+.info {
+    padding: 20px;
+}
+
+.info h3 {
+    color: #e50914;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.info p {
+    color: #ccc;
+    margin: 8px 0;
+}
+
+.precio {
+    color: #fff;
+    font-size: 25px;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+.comprar {
+    display: block;
+    width: 100%;
+    background: #e50914;
+    border: none;
+    padding: 13px;
+    color: white;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.comprar:hover {
+    background: #a90008;
+}
+
+.nosotros {
+    background: #1c1c1c;
+    padding: 45px 20px;
+    text-align: center;
+}
+
+.nosotros h2 {
+    color: #e50914;
+    margin-bottom: 20px;
+    font-size: 30px;
+}
+
+.nosotros p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.8;
+    color: #ddd;
+}
+
+footer {
+    background: black;
+    text-align: center;
+    padding: 25px;
+    border-top: 3px solid #e50914;
+}
+
+footer p {
+    margin: 8px;
+    color: #ccc;
+}
+
+footer h3 {
+    color: #e50914;
+}
+
+@media(max-width:600px) {
+    header {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    .portada h2 {
+        font-size: 34px;
+    }
+
+    .catalogo {
+        padding: 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🏍️ AMANTES POR LAS MOTOS</h1>
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#motos">Motos</a>
+        <a href="#nosotros">Nosotros</a>
+    </nav>
+</header>
+
+<section class="portada" id="inicio">
+    <div>
+        <h2>AMANTES POR LAS MOTOS</h2>
+        <p>¡Tu pasión sobre dos ruedas comienza aquí!</p>
+        <p>Encuentra la motocicleta de tus sueños.</p>
+        <a href="#motos" class="boton">VER CATÁLOGO</a>
+    </div>
+</section>
+
+<section class="titulo" id="motos">
+    <h2>NUESTRO CATÁLOGO</h2>
+    <p>Descubre nuestros modelos deportivos favoritos 🏁</p>
+</section>
+
+<section class="catalogo">
+
+    <div class="moto">
+        <img src="yamaha.jpg"
+        alt="Yamaha YZF R1">
+        <div class="info">
+            <h3>Yamaha YZF-R1</h3>
+            <p>Marca: Yamaha</p>
+            <p>Modelo: R1</p>
+            <p>Motor: 998 cc</p>
+            <div class="precio">$19,500</div>
+            <button class="comprar" onclick="comprar('Yamaha YZF-R1', '19,500')">
+                Comprar ahora
+            </button>
+        </div>
+    </div>
+
+    <div class="moto">
+        <img src="honda.jpg"
+        alt="Honda CBR1000RR">
+        <div class="info">
+            <h3>Honda CBR1000RR</h3>
+            <p>Marca: Honda</p>
+            <p>Modelo: Fireblade</p>
+            <p>Motor: 1000 cc</p>
+            <div class="precio">$17,800</div>
+            <button class="comprar" onclick="comprar('Honda CBR1000RR', '17,800')">
+                Comprar ahora
+            </button>
+        </div>
+    </div>
+
+    <div class="moto">
+        <img src="suzuki.jpg"
+        alt="Suzuki GSX R1000">
+        <div class="info">
+            <h3>Suzuki GSX-R1000</h3>
+            <p>Marca: Suzuki</p>
+            <p>Modelo: GSX-R1000</p>
+            <p>Motor: 999 cc</p>
+            <div class="precio">$16,500</div>
+            <button class="comprar" onclick="comprar('Suzuki GSX-R1000', '16,500')">
+                Comprar ahora
+            </button>
+        </div>
+    </div>
+
+    <div class="moto">
+        <img src="ducati.jpg"
+        alt="Ducati Panigale V4">
+        <div class="info">
+            <h3>Ducati Panigale V4</h3>
+            <p>Marca: Ducati</p>
+            <p>Modelo: Panigale V4</p>
+            <p>Motor: 1103 cc</p>
+            <div class="precio">$28,000</div>
+            <button class="comprar" onclick="comprar('Ducati Panigale V4', '28,000')">
+                Comprar ahora
+            </button>
+        </div>
+    </div>
+
+    <div class="moto">
+        <img src="bwm.jpg"
+        alt="BMW S1000RR">
+        <div class="info">
+            <h3>BMW S1000RR</h3>
+            <p>Marca: BMW</p>
+            <p>Modelo: S1000RR</p>
+            <p>Motor: 999 cc</p>
+            <div class="precio">$25,000</div>
+            <button class="comprar" onclick="comprar('BMW S1000RR', '25,000')">
+                Comprar ahora
+            </button>
+        </div>
+    </div>
+
+ <div class="moto">
+        <img src="xr300.jpg"
+        alt="Honda XR300L">
+        <div class="info">
+            <h3>Honda XR300L</h3>
+            <p>Marca: Honda</p>
+            <p>Modelo: S1000RR</p>
+            <p>Motor: 999 cc</p>
+            <div class="precio">$35,000</div>
+            <button class="comprar" onclick="comprar('Honda XR300L', '$35,000')">
+                Comprar ahora
+            </button>
+        </div>
+    </div>
+
+
+ <div class="moto">
+        <img src="africa.jpg"
+        alt="Africa twin">
+        <div class="info">
+            <h3>Africa twin</h3>
+            <p>Marca: Honda</p>
+            <p>Modelo:2021</p>
+            <p>Motor: 1100 cc</p>
+            <div class="precio">$33,500</div>
+            <button class="comprar" onclick="comprar('Africa twin', '$33,500')">
+                Comprar ahora
+            </button>
+        </div>
+    </div>
+
+<div class="moto">
+        <img src="yamahah6.jpg"
+        alt="Yamaha R6">
+        <div class="info">
+            <h3>Yamaha R6</h3>
+            <p>Marca:Yamaha </p>   
+            <p>Modelo:2020</p>
+            <p>Motor: 599 cc</p>
+            <div class="precio">$12,900</div>
+            <button class="comprar" onclick="comprar('Yamaha R6', '$12,900')">
+                Comprar ahora
+            </button>
+        </div>
+    </div>
+
+
+
+ <div class="moto">
+        <img src="suzuki1.1.jpg"
+        alt="Suzuki Dr650">
+        <div class="info">
+            <h3>Suzuki Dr650</h3>
+            <p>Marca: Suzuki</p>
+            <p>Modelo:2026</p>     Yamaha RX 115.jpg
+            <p>Motor: 43 cc</p>
+            <div class="precio">$ 14,000</div>
+            <button class="comprar" onclick="comprar('Suzuki Dr650', '$ 14,000')">
+                Comprar ahora
+            </button>
+        </div>
+    </div>
+
+
+
+<div class="moto">
+        <img src="Yamaha RX 115.jpg"
+        alt=" Yamaha RX 115">
+        <div class="info">
+            <h3> Yamaha RX 115</h3>
+            <p>Marca:Yamaha </p>   
+            <p>Modelo:1998</p>
+            <p>Motor: 115cc</p>
+            <div class="precio">$18,000</div>
+            <button class="comprar" onclick="comprar('Yamaha RX 115', '$18,000')">
+                Comprar ahora
+            </button>
+        </div>
+    </div>
+
+
+</section>
+
+<section class="nosotros" id="nosotros">
+    <h2>SOBRE NOSOTROS</h2>
+    <p>
+        Bienvenidos a Amantes por las Motos, tu espacio dedicado
+        al mundo de las motocicletas deportivas. Aquí encontrarás
+        diferentes marcas, modelos y diseños. Nuestro objetivo es
+        ofrecerte una experiencia increíble para conocer las motos
+        que siempre has soñado.
+        <br><br>
+        ¡Escoge tu sueño hecho realidad! 🏍️
+    </p>
+</section>
+
+<footer>
+    <h3>AMANTES POR LAS MOTOS 🏍️</h3>
+    <p>La pasión por las motos nunca termina.</p>
+    <p>Gracias por visitarnos.</p>
+    <p>© 2026 Amantes por las Motos</p>
+</footer>
+
+<script>
+function comprar(nombre, precio) {
+    alert(
+        "¡Gracias por tu interés!\n\n" +
+        "Motocicleta: " + nombre +
+        "\nPrecio: $" + precio +
+        "\n\nPara continuar, contacta con nuestro vendedor."
+    );
+}
+</script>
+
+</body>
+</html>
